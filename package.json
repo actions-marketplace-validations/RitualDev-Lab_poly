@@ -1,7 +1,7 @@
 {
   "name": "@ritualdev-lab/poly",
   "mcpName": "io.github.RitualDev-Lab/poly",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "Polyglot CLI, task runner & OSV supply-chain firewall across 60 ecosystems (npm, PyPI, Cargo, Go).",
   "type": "module",
   "main": "dist/index.js",
@@ -25,7 +25,8 @@
     "test": "tsx --test",
     "lint": "biome check .",
     "format": "biome format --write .",
-    "check": "biome check ."
+    "check": "biome check .",
+    "verify:pack": "npm run build && npm test && npm pack --dry-run"
   },
   "keywords": [
     "polyglot",
